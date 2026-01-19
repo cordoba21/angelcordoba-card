@@ -1,5 +1,5 @@
-body{
-            min-height: 100vh;
+        .body{
+            min-height: 100dvh;
             margin: 0;
             background-image: url(../images/background.jpg);
             background-size: cover;
@@ -9,36 +9,41 @@ body{
             display: flex;
             align-content: center;
             justify-content: center;
-        }
-        main{
-            max-width: 512px;
-            padding: 16px;
+            align-items: center;
+        } 
+        .card{
+            max-width: 320px;
+            padding: 1rem;
             margin: 16px;
             background-color: rgba(0, 0, 0, 0.5);
-            border-radius: 16px;
+            border-radius: 1rem;
+            box-shadow: 0 0.125rem 0.25rem #fefefe80;
+            background-color: #01050880;
             display: flex;
             flex-direction: column;
+            backdrop-filter: blur(0.5rem);
+            text-align: center;
             align-items: center;
-            gap: 12px;
+            gap: 1rem;
         }
 
-        img{
+        .img{
             display: block;
             border-radius: 50%;
         }
 
-        h1,
-        h2,
-        p{
+        .card_title,
+        .card_subtitle,
+        .card_description{
             margin: 0;
             text-align: center;
         }
 
-        h2{
+        .card_subtitle{
             font-size: 14px;   
         }
 
-        ul{
+        .list{
             padding: 0;
             margin: 0;
             display: flex;
@@ -46,9 +51,24 @@ body{
             list-style: none;
         }
 
-        a{
-            color: white;
+        .link{
+            color: purple;
             text-decoration: none;
             font-weight: bold;
             font-size: 24px;
+        }
+
+        .badge {
+            padding: 0.25rem 0.5rem;
+            border-radius: 0.5rem;
+            background-color: #23b5e8;
+            color: #010508;
+            font-size: 0.75rem;
+            font-weight: bold;
+            transition: box-shadow 0.25s, filter 0.25s;
+
+            &:hover {
+                box-shadow: 0 0.125rem 0.25rem 0 #23b5e8;
+                filter: brightness(1.25);
+            }
         }
